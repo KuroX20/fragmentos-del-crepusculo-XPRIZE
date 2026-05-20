@@ -1,0 +1,8 @@
+{
+  "name": "Fragmentos del Crepúsculo",
+  "description": "Una aplicación de progresión de vida (RPG en la vida real) diseñada para guiar a Kuro a través de Misiones Diarias y Soporte Psicológico utilizando a Luna (IA).",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}
